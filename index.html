@@ -18,7 +18,7 @@
   <!-- A. HEADER -->
   <header class="header" id="header">
     <div class="container header__in">
-      <a href="#inicio" class="brand" data-bind="name">Emmbella Sweet Cake</a>
+      <a href="#inicio" class="brand brand--logo"><img src="images/logo.png" alt="" width="516" height="298"><span data-bind="name">Emmbella Sweet Cake</span></a>
       <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
       <nav class="nav" id="menu" aria-label="Principal">
         <a href="#inicio">Inicio</a>
@@ -62,6 +62,7 @@
           <button class="chip is-active" data-filter="todos" aria-pressed="true">Todos</button>
           <button class="chip" data-filter="horneados" aria-pressed="false">Horneados</button>
           <button class="chip" data-filter="postres" aria-pressed="false">Postres</button>
+          <button class="chip" data-filter="tortas" aria-pressed="false">Tortas</button>
           <button class="chip" data-filter="bebidas" aria-pressed="false">Bebidas</button>
         </div>
         <!-- Las tarjetas se generan desde CONFIG.products en script.js -->
@@ -116,8 +117,8 @@
         <div class="sedes" id="sedes"></div>
         <div class="social" id="social" aria-label="Redes sociales"></div>
         <ul class="info">
-          <li><strong>Teléfono</strong><a href="#" data-bind="phoneText" data-href="tel">+57 300 000 0000</a></li>
-          <li><strong>Ubicación</strong><span data-bind="location">Tu dirección, Ciudad</span></li>
+          <li><strong>Teléfono</strong><a href="#" data-bind="phoneText" data-href="tel">+57 318 892 2109</a></li>
+          <li><strong>Ubicación</strong><span data-bind="location"></span></li>
         </ul>
       </div>
     </section>
@@ -128,7 +129,6 @@
     <div class="container footer__in">
       <div><img class="footer__logo" src="images/logo.png" alt="Logo Emmbella Sweet Cake" loading="lazy" width="516" height="298"><p class="brand" data-bind="name">Emmbella Sweet Cake</p><p>Hojaldres con amor. Pasteles, pastelitos y bebidas hechos a mano.</p></div>
       <nav aria-label="Pie de página"><a href="#inicio">Inicio</a><a href="#productos">Productos</a><a href="#galeria">Galería</a><a href="#precios">Precios</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></nav>
-      <div><a href="#" data-bind="phoneText" data-href="tel">+57 300 000 0000</a><p data-bind="location">Tu dirección, Ciudad</p></div>
     </div>
     <p class="copy">© <span id="year"></span> <span data-bind="name">Emmbella Sweet Cake</span>. Todos los derechos reservados.</p>
   </footer>

@@ -64,7 +64,7 @@ p { margin: 0 0 1em; }
 .actions { display: flex; flex-direction: column; gap: .75rem; }
 .hero__media { position: relative; margin-bottom: 2.5rem; }
 .hero__media > img:first-child { width: 100%; aspect-ratio: 4 / 3.4; object-fit: cover; border-radius: 120px 120px var(--radio) var(--radio); box-shadow: var(--sombra); }
-.hero__logo { position: absolute; width: 46%; max-width: 230px; right: 4%; bottom: -2rem; filter: drop-shadow(0 8px 14px rgba(0, 0, 0, .3)); animation: float 5s ease-in-out infinite; }
+.hero__logo { position: absolute; width: 46%; max-width: 230px; right: 4%; bottom: -2rem; filter: drop-shadow(0 8px 14px rgba(0, 0, 0, .3)); animation: float 3s ease-in-out infinite; }
 @keyframes float { 50% { transform: translateY(-8px); } }
 
 /* Secciones */
@@ -225,7 +225,7 @@ h2::after { content: "\2665"; display: block; max-width: 18rem; margin: .5rem au
 .hero__media > img:first-child { border: 6px double var(--berenjena); box-shadow: 0 10px 24px rgba(75, 31, 72, .2); }
 .hero__logo { filter: drop-shadow(0 8px 12px rgba(75, 31, 72, .4)); }
 .card { background: var(--blanco); border: 6px double var(--berenjena); box-shadow: 0 6px 16px rgba(75, 31, 72, .15); }
-.card:hover { box-shadow: 0 12px 26px rgba(75, 31, 72, .25); }
+.card:hover { box-shadow: 0px 1px 25px rgba(153, 47, 146, 0.365); }
 .card img { border-bottom: 2px solid var(--dorado); }
 .card__body { text-align: center; }
 .tag { background: none; padding: 0; color: var(--dorado-osc); font: italic 500 .95rem var(--f-titulo); }
@@ -240,7 +240,7 @@ h2::after { content: "\2665"; display: block; max-width: 18rem; margin: .5rem au
 .prices .dots { border-bottom: 2px dotted var(--dorado); }
 .contact { background: var(--berenjena); border-top: 5px double var(--dorado); }
 .contact p { color: var(--rosa-suave); }
-.sede { border: 5px double var(--dorado); box-shadow: none; background: var(--rosa-claro); }
+.sede { border: 5px double var(--dorado); box-shadow: none; background: var(--dorado-osc); }
 .info strong { color: var(--dorado); }
 .social a { border-color: var(--dorado); color: var(--rosa-claro); }
 .social a:hover { background: var(--dorado); color: var(--berenjena); }
@@ -261,3 +261,11 @@ h2::after { content: "\2665"; display: block; max-width: 18rem; margin: .5rem au
 .lightbox p { margin: .5rem 0 0; font-size: .85rem; }
 @media (min-width: 600px) { .gallery { grid-template-columns: repeat(3, 1fr); gap: 1rem; } }
 @media (min-width: 900px) { .gallery { grid-template-columns: repeat(4, 1fr); } }
+/* Logo junto al nombre en el header */
+.brand--logo { display: flex; align-items: center; gap: .5rem; font-weight: bold;  }
+.brand--logo img { height: 44px; width: auto; display: block; }
+
+.sede { background: var(--rosa-suave); }
+.contact .sede h3{font-weight:bold;}
+.contact .sede p { color: var(--berenjena); }
+.contact .sede a { color: var(--morado); }

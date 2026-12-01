@@ -1,25 +1,19 @@
-/* ==========================================================
-   Emmbella Sweet Cake — JavaScript Vanilla
-   ========================================================== */
-
-/* ---------- DATOS EDITABLES DEL NEGOCIO (cambia aquí) ---------- */
 const CONFIG = {
   name: "Emmbella Sweet Cake",
-  whatsappNumber: "573000000000",        // Código de país + número, sin + ni espacios
-  phoneText: "+57 300 000 0000",         // Cómo se muestra el teléfono
-  location: "Sede principal: tu dirección, Ciudad",
+  whatsappNumber: "573188922109",        //Numero para wsp
+  phoneText: "+57 318 892 2109",         // Como se muestra el telefono
+  location: "Sede principal: dirección, Itagüí",
   whatsappMessage: "¡Hola! Me gustaría hacer un pedido.",
 
-  // Sedes: agrega o quita las que necesites. "mapa" es opcional (enlace de Google Maps).
+  // Sedes: pendiente por poner direccion en mapa
   sedes: [
-    { nombre: "Sede principal", direccion: "Tu dirección, Ciudad", horario: "Lun a Sáb · 8:00 a. m. – 8:00 p. m.", mapa: "" },
-    { nombre: "Sede 2", direccion: "Dirección de la sede 2", horario: "Horario por confirmar", mapa: "" }
+    { nombre: "Sede Itagúí", direccion: "dirección sede 1", horario: "Por confirmar ambas", mapa: "" },
+    { nombre: "Sede Envigado", direccion: "Dirección de la sede 2", horario: "Horario por confirmar", mapa: "" }
   ],
 
   // Redes: reemplaza "#" por tu enlace real de Instagram (y otras redes).
   social: [
-    { texto: "Instagram @emmbella_sweetcake", url: "#" },
-    { texto: "Instagram sede 2", url: "#" }
+    { texto: "Nuestro Intagram", url: "#" }
   ],
 
   // Productos y precios. Escribe el precio como texto, p. ej. "$5.000". Vacío = "Consultar".
@@ -42,7 +36,8 @@ const CONFIG = {
     { nombre: "Crema de avena", cat: "bebidas", precio: "", img: "", desc: "Cremosa y preparada como en casa." },
     { nombre: "Sodas artesanales", cat: "bebidas", precio: "", img: "", desc: "Refrescantes, con fruta y mucho sabor." },
     { nombre: "Café, tinto y aromática", cat: "bebidas", precio: "", img: "", desc: "Calientes, para acompañar tu pastel." },
-    { nombre: "Gaseosas y leche", cat: "bebidas", precio: "", img: "", desc: "Para completar tu combo." }
+    { nombre: "Gaseosas y leche", cat: "bebidas", precio: "", img: "", desc: "Para completar tu combo." },
+    { nombre: "Tortas", cat: "tortas", precio: "", img: "", desc: "Tortas con cobertura blanca y chocolate, hechas por encargo." }
   ],
 
   // Galería: fotos reales (archivo en assets/images + texto alternativo)
@@ -109,7 +104,7 @@ $$("[data-bind]").forEach(el => {
 $$("[data-wa]").forEach(a => { a.href = waLink; a.target = "_blank"; a.rel = "noopener"; });
 $("#year").textContent = new Date().getFullYear();
 
-/* ---------- Menú hamburguesa ---------- */
+/* ---------- Menu hamburguesa ---------- */
 const burger = $("#burger"), menu = $("#menu");
 function toggleMenu(open) {
   menu.classList.toggle("is-open", open);
@@ -139,7 +134,7 @@ $$(".chip").forEach(chip => chip.addEventListener("click", () => {
   });
 }));
 
-/* ---------- Aparición al hacer scroll ---------- */
+/* ---------- Aparicion al hacer scroll ---------- */
 const reveals = $$(".reveal");
 if ("IntersectionObserver" in window) {
   const io = new IntersectionObserver(entries => entries.forEach(e => {
